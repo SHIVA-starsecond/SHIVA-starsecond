@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Header Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Akarsh%20Shukla&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Engineer%20%7C%20MERN%20%26%20SQL%20Developer&descAlignY=60&descSize=18" alt="Akarsh Shukla Banner" />
+<!-- Header Banner (Hosted in Repo) -->
+<img width="100%" src="./assets/header.svg" alt="Akarsh Shukla Banner" />
+
+<br />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://akarsh-shukla-portfolio-drab.vercel.app">
@@ -61,8 +63,8 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SHIVA-starsecond&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVA-starsecond&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHIVA-starsecond&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SHIVA-starsecond&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <br />
@@ -83,5 +85,7 @@
   </picture>
 </div>
 
-<!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer Wave" />
+<br />
+
+<!-- Footer Wave (Hosted in Repo) -->
+<img width="100%" src="./assets/footer.svg" alt="Footer Wave" />
